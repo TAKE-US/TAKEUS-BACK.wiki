@@ -5,7 +5,7 @@
 + **GET**  
   + [전체 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EC%A0%84%EC%B2%B4-%EA%B0%95%EC%95%84%EC%A7%80%EB%93%A4-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)  
   + [강아지 한마리 상세정보 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
-  + [공항에 맞는 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [도착지에 맞는 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [내가 올린 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [삭제된 강아지들 조회하기 (테스트용)](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   
@@ -27,7 +27,7 @@
   + [전체 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [후기 하나 상세정보 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [해시태그에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
-  + [공항에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [도착지에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [내 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   
 + **POST**  
