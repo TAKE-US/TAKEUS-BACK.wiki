@@ -1,1 +1,60 @@
-Welcome to the TAKEUS-BACK wiki!
+# Base URI: takeus-load-balancer-df429d1c80a7777c.elb.ap-northeast-2.amazonaws.com:5000
+
+### Dogs  
+
++ **GET**  
+  + [전체 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [강아지 한마리 상세정보 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [공항에 맞는 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [내가 올린 강아지들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [삭제된 강아지들 조회하기 (테스트용)](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **POST**  
+  + [강아지 등록하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **PUT**  
+  + [강아지 상태만 수정하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [강아지의 정보 전부 수정하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **DELETE**  
+  + [강아지 삭제하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
+* * *  
+  
+### Reviews  
+  
++ **GET**  
+  + [전체 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [후기 하나 상세정보 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [해시태그에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [공항에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [내 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **POST**  
+  + [후기 등록하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **PUT**  
+  + [후기 수정하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **DELETE**  
+  + [후기 삭제하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+    
+* * *  
+  
+### Users  
+  
++ **GET**  
+  + [회원들 정보 가져오기 (테스트용)](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **POST**  
+  + [로그인하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
+* * *  
+  
+### Utils  
+  
++ **GET**  
+  + [공항정보 가져오기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  
++ **POST**  
+  + [이메일 보내기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
