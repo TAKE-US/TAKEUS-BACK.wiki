@@ -26,8 +26,8 @@
 + **GET**  
   + [전체 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [후기 하나 상세정보 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
-  + [해시태그에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
-  + [도착지에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [해시태그나 공항에 맞는 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
+  + [해시태그와 공항을 함께 가진 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   + [내 후기들 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki)  
   
 + **POST**  
