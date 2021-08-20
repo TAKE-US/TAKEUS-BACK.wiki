@@ -40,6 +40,16 @@
   + [후기 삭제하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%ED%9B%84%EA%B8%B0-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)  
     
 * * *  
+
+### Reports
+
++ **GET**  
+  + [전체 신고 조회하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EC%A0%84%EC%B2%B4-%EC%8B%A0%EA%B3%A0-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)  
+  
++ **POST**  
+  + [신고 등록하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EA%B0%95%EC%95%84%EC%A7%80-%EB%93%B1%EB%A1%9D%ED%95%98%EA%B8%B0)  
+  
+* * *  
   
 ### Users  
   
