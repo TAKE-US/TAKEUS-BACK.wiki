@@ -1,4 +1,3 @@
-## Takeus 서버 API 명세서
 ## 📌 Base URI : [takeus-load-balancer-df429d1c80a7777c.elb.ap-northeast-2.amazonaws.com:5000](http://takeus-load-balancer-df429d1c80a7777c.elb.ap-northeast-2.amazonaws.com:5000/)
 
 ### Dogs  
