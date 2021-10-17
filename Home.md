@@ -58,7 +58,7 @@
   
 + **POST**  
   + [로그인하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)  
-  
+  + [네이버로그인하기](www.naver.com)
 * * *  
   
 ### Utils  
