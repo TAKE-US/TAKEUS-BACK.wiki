@@ -19,6 +19,9 @@
 + **DELETE**  
   + [강아지 삭제하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EA%B0%95%EC%95%84%EC%A7%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)  
   
++ **PATCH**  
+  + [강아지 삭제하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EA%B0%95%EC%95%84%EC%A7%80-%EC%82%AD%EC%A0%9C%ED%95%98%EA%B8%B0)  
+
 * * *  
   
 ### Reviews  
