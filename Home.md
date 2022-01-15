@@ -58,6 +58,7 @@
   
 + **GET**  
   + [회원들 정보 가져오기 (테스트용)](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%ED%9A%8C%EC%9B%90%EB%93%A4-%EC%A0%95%EB%B3%B4-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0-(%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9))  
+  + [새로운 Access Token 발급받기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/Refresh-Token%EC%9C%BC%EB%A1%9C-Access-Token-%EB%B0%9C%EA%B8%89%EB%B0%9B%EA%B8%B0)
   
 + **POST**  
   + [로그인하기](https://github.com/TAKE-US/TAKEUS-BACK/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EA%B8%B0)  
