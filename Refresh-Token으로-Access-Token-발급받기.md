@@ -23,7 +23,7 @@ None
 ```
 
 ## Response  
-**Example URL : {{baseURL}}/api/users/login**
+**Example URL : {{baseURL}}/api/users/token**
 > Success : 200
 ```json
 {
