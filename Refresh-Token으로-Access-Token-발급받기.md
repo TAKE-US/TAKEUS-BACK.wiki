@@ -8,7 +8,7 @@ GET : /api/users/token
 ## Request Header  
 ```
 Content-Type: application/json
-x-auth-token : 로그인 시 받는 jwt refresh token 
+refresh-token : 로그인 시 받는 JWT Refresh Token 
 ```  
 
 ## Request Params
@@ -27,14 +27,14 @@ None
 > Success : 200
 ```json
 {
-    "AccessToken" : "asdf",
-    "issuedAt" : "12344564"
+    "accessToken": "aaa.bbb.ccc",
+    "isseudAt": 1642255747
 }
 ```
-> Error : 404
+> 토큰이 없거나 잘못된 경우: 401
 ```json
 {
-
+    "error": "Token is not valid"
 }
 ```
 
