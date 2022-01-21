@@ -8,7 +8,6 @@ GET : /api/users/token
 ## Request Header  
 ```
 Content-Type: application/json
-refresh-token : 로그인 시 받는 JWT Refresh Token 
 ```  
 
 ## Request Params
